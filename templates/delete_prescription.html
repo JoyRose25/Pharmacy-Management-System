@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Prescription</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="form-card">
+    <h2>Delete Prescription</h2>
+    <form action="{{ url_for('delete_prescription') }}" method="POST">
+        <input type="number" name="pres_id" placeholder="Prescription ID (to delete)" required min="1">
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+    <a href="{{ url_for('prescription') }}" class="back">⬅ Back</a>
+</div>
+</body>
+</html>

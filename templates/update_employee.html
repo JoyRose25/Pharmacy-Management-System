@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Employee</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="form-card">
+    <h2>Update Employee</h2>
+    <form action="{{ url_for('update_employee') }}" method="POST">
+        <input type="number" name="emp_id" placeholder="Employee ID (to update)" required min="1" max="9999999999">
+        <input type="text" name="name" placeholder="New Name" maxlength="100">
+        <input type="number" name="phone_number" placeholder="New Phone Number" min="1000000000" max="9999999999">
+        <input type="number" name="salary" placeholder="New Salary" min="0">
+        <button type="submit" class="submit-btn">Update</button>
+    </form>
+    <a href="{{ url_for('employee') }}" class="back">⬅ Back</a>
+</div>
+</body>
+</html>

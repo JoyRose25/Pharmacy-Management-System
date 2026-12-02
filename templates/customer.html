@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="module-header">
+    <span class="header-title">Customer Details</span>
+    <div class="top-actions">
+        <!-- Navigation links to other pages -->
+        <a href="{{ url_for('update_customer_page') }}" class="top-btn">Update</a>
+        <a href="{{ url_for('delete_customer_page') }}" class="top-btn">Delete</a>
+        <a href="{{ url_for('display_customer') }}" class="top-btn display-top">Display</a>
+    </div>
+</header>
+
+<div class="form-card">
+    <h2>Add New Customer</h2>
+    <!-- This form is for inserting new customers -->
+    <form action="{{ url_for('add_customer') }}" method="POST">
+        <input type="number" name="cust_id" placeholder="Customer ID" required min="1">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="number" name="phone_number" placeholder="Phone Number" required min="1000000000" max="9999999999">
+        <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+        <input type="email" name="email" placeholder="Email" required>
+        <button type="submit" class="submit-btn">Add Customer</button>
+    </form>
+    <a href="{{ url_for('home') }}" class="back">⬅ Back to Home</a>
+</div>
+
+</body>
+</html>

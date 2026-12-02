@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Customer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="form-card">
+    <h2>Update Customer</h2>
+    <form action="{{ url_for('update_customer') }}" method="POST">
+        <!-- Numeric-only input for CUST_ID -->
+        <input type="number" name="cust_id" placeholder="Customer ID (to update)" required min="1">
+
+        <!-- Text input for Name -->
+        <input type="text" name="name" placeholder="New Name">
+
+        <!-- Numeric-only input for Phone Number -->
+        <input type="number" name="phone_number" placeholder="New Phone" min="1000000000" max="9999999999">
+
+        <!-- Dropdown for Gender -->
+        <select name="gender">
+            <option value="">Select New Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <!-- Email input -->
+        <input type="email" name="email" placeholder="New Email">
+
+        <button type="submit" class="submit-btn">Update</button>
+    </form>
+    <a href="{{ url_for('customer') }}" class="back">⬅ Back</a>
+</div>
+</body>
+</html>

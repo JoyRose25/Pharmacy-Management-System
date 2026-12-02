@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stock</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="module-header">
+    <span class="header-title">Stock Details</span>
+    <div class="top-actions">
+        <a href="{{ url_for('update_stock_page') }}" class="top-btn">Update</a>
+        <a href="{{ url_for('delete_stock_page') }}" class="top-btn">Delete</a>
+        <a href="{{ url_for('display_stock') }}" class="top-btn display-top">Display</a>
+    </div>
+</header>
+
+<div class="form-card">
+    <h2>Enter Stock Information</h2>
+    <form action="{{ url_for('add_stock') }}" method="POST">
+        <input type="number" name="med_id" placeholder="Medicine ID" required min="1" max="9999999999">
+        <input type="number" name="quantity" placeholder="Quantity" required min="0">
+        <input type="number" name="reorder_level" placeholder="Reorder Level" required min="0">
+        <button type="submit" class="submit-btn">Submit</button>
+    </form>
+    <a href="{{ url_for('home') }}" class="back">⬅ Back to Home</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supplier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="module-header">
+    <span class="header-title">Supplier Details</span>
+    <div class="top-actions">
+        <a href="{{ url_for('update_supplier_page') }}" class="top-btn">Update</a>
+        <a href="{{ url_for('delete_supplier_page') }}" class="top-btn">Delete</a>
+        <a href="{{ url_for('display_supplier') }}" class="top-btn display-top">Display</a>
+    </div>
+</header>
+
+<div class="form-card">
+    <h2>Enter Supplier Information</h2>
+    <form action="{{ url_for('add_supplier') }}" method="POST">
+        <input type="number" name="supp_id" placeholder="Supplier ID" required min="1" max="9999999999">
+        <input type="text" name="name" placeholder="Name" required maxlength="100">
+        <input type="number" name="phone_number" placeholder="Phone Number" required min="1000000000" max="9999999999">
+        <input type="number" name="license_number" placeholder="License Number" required min="1" max="9999999999">
+        <button type="submit" class="submit-btn">Submit</button>
+    </form>
+    <a href="{{ url_for('home') }}" class="back">⬅ Back to Home</a>
+</div>
+
+</body>
+</html>

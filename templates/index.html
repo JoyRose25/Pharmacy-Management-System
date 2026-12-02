@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharmacy Management System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav class="navbar">
+    
+    <div class="logo">PharmacyMS</div>
+    <div class="nav-links">
+        
+
+        <a href="/">Home</a>
+        <a href="#controls">Controls</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Pharmacy Management System</h1>
+        <p>Manage medicines, customers, prescriptions and stock efficiently</p>
+    </div>
+</section>
+
+<section id="controls" class="modules-section">
+    <h2>Smart Controls</h2>
+
+    <div class="cards">
+        <a href="/customer" class="card">Customer details</a>
+        <a href="/medicine" class="card">Medicine</a>
+        <a href="/supplier" class="card">Supplier details</a>
+        <a href="/prescription" class="card">Prescription</a>
+        <a href="/stock" class="card">Stock details</a>
+        <a href="/employee" class="card">Employees details</a>
+    </div>
+</section>
+
+</body>
+</html>

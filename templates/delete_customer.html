@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Customer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="form-card">
+    <h2>Delete Customer</h2>
+    <form action="{{ url_for('delete_customer') }}" method="POST">
+        <input type="text" name="cust_id" placeholder="Customer ID (to delete)" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+    <a href="{{ url_for('customer') }}" class="back">⬅ Back</a>
+</div>
+</body>
+</html>

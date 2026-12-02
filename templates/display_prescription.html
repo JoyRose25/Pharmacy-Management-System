@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prescription Records</title>
+</head>
+<body>
+    <h2>Prescription Records</h2>
+    <table border="1">
+        <tr>
+            <th>Prescription ID</th>
+            <th>Customer ID</th>
+            <th>Doctor Name</th>
+            <th>Prescription Date</th>
+        </tr>
+        {% for row in prescription_data %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <a href="{{ url_for('home') }}">← Back to Home</a>
+</body>
+</html>

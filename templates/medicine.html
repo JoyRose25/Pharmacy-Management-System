@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="module-header">
+    <span class="header-title">Medicine Details</span>
+    <div class="top-actions">
+        <a href="{{ url_for('update_medicine_page') }}" class="top-btn">Update</a>
+        <a href="{{ url_for('delete_medicine_page') }}" class="top-btn">Delete</a>
+        <a href="{{ url_for('display_medicine') }}" class="top-btn display-top">Display</a>
+    </div>
+</header>
+
+
+<div class="form-card">
+    <h2>Enter Medicine Information</h2>
+    <form action="{{ url_for('add_medicine') }}" method="POST">
+        <input type="text" name="med_id" placeholder="Medicine ID" required>
+        <input type="text" name="name" placeholder="Medicine Name" required>
+        <input type="text" name="brand" placeholder="Brand/Manufacturer" required>
+        <input type="number" name="price" placeholder="Price" step="0.01" required>
+        <button type="submit" class="submit-btn">Submit</button>
+    </form>
+    <a href="{{ url_for('home') }}" class="back">⬅ Back to Home</a>
+</div>
+
+</body>
+</html>

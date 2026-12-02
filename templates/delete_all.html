@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Records</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-card">
+    <h2>Delete Customer</h2>
+    <form action="{{ url_for('delete_customer') }}" method="POST">
+        <input type="text" name="cust_id" placeholder="Customer ID" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+</div>
+
+<div class="form-card">
+    <h2>Delete Supplier</h2>
+    <form action="{{ url_for('delete_supplier') }}" method="POST">
+        <input type="text" name="supp_id" placeholder="Supplier ID" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+</div>
+
+<div class="form-card">
+    <h2>Delete Medicine</h2>
+    <form action="{{ url_for('delete_medicine') }}" method="POST">
+        <input type="text" name="med_id" placeholder="Medicine ID" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+</div>
+
+<div class="form-card">
+    <h2>Delete Employee</h2>
+    <form action="{{ url_for('delete_employee') }}" method="POST">
+        <input type="text" name="emp_id" placeholder="Employee ID" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+</div>
+
+<div class="form-card">
+    <h2>Delete Stock</h2>
+    <form action="{{ url_for('delete_stock') }}" method="POST">
+        <input type="text" name="med_id" placeholder="Medicine ID (in stock)" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+</div>
+
+<div class="form-card">
+    <h2>Delete Prescription</h2>
+    <form action="{{ url_for('delete_prescription') }}" method="POST">
+        <input type="text" name="pres_id" placeholder="Prescription ID" required>
+        <button type="submit" class="submit-btn">Delete</button>
+    </form>
+</div>
+
+<a href="{{ url_for('home') }}" class="back">⬅ Back to Home</a>
+</body>
+</html>

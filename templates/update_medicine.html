@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Medicine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="form-card">
+    <h2>Update Medicine</h2>
+    <form action="{{ url_for('update_medicine') }}" method="POST">
+        <input type="number" name="med_id" placeholder="Medicine ID (to update)" required>
+        <input type="text" name="name" placeholder="New Name">
+        <input type="text" name="brand" placeholder="New Brand/Manufacturer">
+        <input type="number" step="0.01" name="price" placeholder="New Price">
+        <button type="submit" class="submit-btn">Update</button>
+    </form>
+    <a href="{{ url_for('medicine') }}" class="back">⬅ Back</a>
+</div>
+</body>
+</html>
